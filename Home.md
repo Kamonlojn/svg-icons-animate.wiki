@@ -1,0 +1,1 @@
+Welcome to the SVG Success, Fail, Warning sign wiki
